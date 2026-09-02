@@ -16,13 +16,3 @@ My name is **Lucas Pedro Américo** and I am focused on DevOps and Kubernetes pr
 ![NodeJS](https://img.shields.io/badge/Code-Node.js-8a7a6e?style=flat-square&labelColor=342e2b&logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/Code-TypeScript-8a7a6e?style=flat-square&labelColor=342e2b&logo=typescript&logoColor=white)
 
-### 📈 GitHub Stats
-
-<p align="left">
-  <a href="https://github.com/LPA-K8s">
-    <img src="https://github-readme-stats.vercel.app/api?username=LPA-K8s&show_icons=true&hide_border=true&theme=radical" alt="LPA-K8s's GitHub Stats" />
-  </a>
-  <a href="https://github.com/LPA-K8s">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LPA-K8s&layout=compact&hide_border=true&theme=radical" alt="Top Languages" />
-  </a>
-</p>
