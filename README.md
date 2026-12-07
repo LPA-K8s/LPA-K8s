@@ -8,11 +8,9 @@ My name is **Lucas Pedro Américo** and I am focused on DevOps and Kubernetes pr
 ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-8a7a6e?style=flat-square&labelColor=342e2b&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/OS-Linux-8a7a6e?style=flat-square&labelColor=342e2b&logo=linux&logoColor=white)
 ![AWS](https://img.shields.io/badge/Cloud-AWS-8a7a6e?style=flat-square&labelColor=342e2b&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Cloud-Azure-8a7a6e?style=flat-square&labelColor=342e2b&logo=microsoft-azure&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloud-Cloudflare-8a7a6e?style=flat-square&labelColor=342e2b&logo=cloudflare&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/Tools-PostgreSQL-8a7a6e?style=flat-square&labelColor=342e2b&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Code-Python-8a7a6e?style=flat-square&labelColor=342e2b&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Code-Java-8a7a6e?style=flat-square&labelColor=342e2b&logo=openjdk&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/Code-Node.js-8a7a6e?style=flat-square&labelColor=342e2b&logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/Code-TypeScript-8a7a6e?style=flat-square&labelColor=342e2b&logo=typescript&logoColor=white)
-
